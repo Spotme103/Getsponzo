@@ -280,7 +280,7 @@ const {
   useContext,
   createContext
 } = React;
-const VERSION = "v13";
+const VERSION = "v13.6";
 const PHOTO = "data:image/jpeg;base64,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";
 const MODELS = ["gemini-2.5-flash", "gemini-2.0-flash", "gemini-flash-latest"];
 async function gemini(key, prompt, json) {
@@ -2029,6 +2029,51 @@ const DICT = {
   "Mercado": "Market",
   "Contacto": "Contact",
   "Avisos": "Notifications",
+  "🤝 Co-patrocinio": "🤝 Co-sponsorship",
+  "¿Cuántas marcas pueden tomar este paquete?": "How many brands can take this package?",
+  "Precio por marca. Compartes el evento con otras marcas.": "Price per brand. You share the event with other brands.",
+  "Ya hay una marca de tu rubro en este paquete.": "There is already a brand from your sector in this package.",
+  "Ya tomaste un cupo de este paquete.": "You already took a slot in this package.",
+  "Ir a mis eventos": "Go to my events",
+  "Armar cupos sugeridos →": "Build suggested slots →",
+  "Co-patrocinio:": "Co-sponsorship:",
+  "🏷️ Lo primero que preguntan las marcas": "🏷️ What brands ask first",
+  "¿Qué documento puedes entregar?": "Which tax document can you issue?",
+  "🧾 Factura": "🧾 Invoice",
+  "🧾 Factura exenta": "🧾 VAT-exempt invoice",
+  "📄 Boleta de honorarios": "📄 Fee receipt",
+  "Todavía ninguno": "None yet",
+  "¿Necesitas anticipo para producir?": "Do you need an advance to produce?",
+  "No": "No",
+  "Si pides anticipo, la propuesta de la marca parte con ese porcentaje.": "If you ask for an advance, the brand's proposal starts with that percentage.",
+  "Guardado": "Saved",
+  "Las marcas lo ven en tu ficha": "Brands see it on your profile",
+  "Cómo sacarla gratis →": "How to get it for free →",
+  "🤝 Trae a una marca y gana 1 mes de Pro": "🤝 Bring a brand and get 1 month of Pro",
+  "🤝 Invita a otra marca y gana 1 mes de Pro Marca": "🤝 Invite another brand and get 1 month of Brand Pro",
+  "🔗 Copiar mi link": "🔗 Copy my link",
+  "💬 Enviar por WhatsApp": "💬 Send on WhatsApp",
+  "Todavía ninguna marca entró con tu link.": "No brand has joined with your link yet.",
+  "Responder ahora": "Reply now",
+  "🔁 Vuelve a patrocinar a quien ya cumplió": "🔁 Sponsor again those who delivered",
+  "Renovar": "Renew",
+  "🔁 ¿Repetimos?": "🔁 Shall we do it again?",
+  "Proponer otro acuerdo": "Propose another deal",
+  "Ya confían en GetSponzo": "Already trusting GetSponzo",
+  "¿Por qué no hacerlo por WhatsApp?": "Why not just use WhatsApp?",
+  "Puedes, pero esto es lo que pierdes.": "You can, but this is what you lose.",
+  "🧾 Solo los que emiten factura": "🧾 Only those who issue invoices",
+  "🧾 Emite factura": "🧾 Issues invoices",
+  "⚖️ Equilibrio del mercado": "⚖️ Market balance",
+  "🏆 Casos": "🏆 Cases",
+  "Cómo entregar factura o boleta": "How to issue an invoice or receipt",
+  "Contrato con cada entrega detallada": "Contract with every deliverable detailed",
+  "Pago": "Payment",
+  "Si algo sale mal": "If something goes wrong",
+  "Reputación": "Reputation",
+  "Métricas para la marca": "Metrics for the brand",
+  "Renovar el año siguiente": "Renewing next year",
+  "Ficha de proveedor y documentos": "Supplier form and documents",
   "Ayuda": "Help",
   "Actualizar": "Refresh",
   "Entrar": "Log in",
@@ -5144,6 +5189,7 @@ function RolePick({
       bio: "",
       loc: "",
       created: new Date().toISOString(),
+      ...refField(),
       ...(band != null ? {
         budgetBand: band,
         budgetAt: new Date().toISOString()
@@ -5408,6 +5454,13 @@ function proStatus(u) {
     pro: true,
     src: "fundador",
     until: f.proUntil,
+    f
+  };
+  const rp_ = refPro(u);
+  if (rp_) return {
+    pro: true,
+    src: "referido",
+    until: rp_.until,
     f
   };
   return {
@@ -9992,7 +10045,7 @@ function Landing({
       marginTop: 3,
       maxWidth: 95
     }
-  }, l)))))), React.createElement(PillarsStrip, null), React.createElement("section", {
+  }, l)))))), React.createElement(PillarsStrip, null), React.createElement(CasesStrip, null), React.createElement(WhatsAppVs, null), React.createElement("section", {
     style: {
       padding: "52px 0",
       background: "var(--bg2)"
@@ -10489,6 +10542,7 @@ function Auth({
       bio: "",
       loc: "",
       created: new Date().toISOString(),
+      ...refField(),
       ...(band != null ? {
         budgetBand: band,
         budgetAt: new Date().toISOString()
@@ -11182,7 +11236,7 @@ function HomeView() {
     className: "greet"
   }, h < 12 ? "Buenos días" : h < 20 ? "Buenas tardes" : "Buenas noches", ", ", first(user.name), " \uD83D\uDC4B"), React.createElement("p", {
     className: "cmu tmd"
-  }, isP ? "Aquí ves lo que tienes que hacer para conseguir y cobrar tus patrocinios." : "Aquí ves tus patrocinios: solo pagas cada entrega cuando la apruebas.")), REAL && AUTH && AUTH.currentUser && !AUTH.currentUser.emailVerified && React.createElement(VerifyBanner, null), React.createElement(BudgetAskCard, null), done < steps.length && React.createElement("div", {
+  }, isP ? "Aquí ves lo que tienes que hacer para conseguir y cobrar tus patrocinios." : "Aquí ves tus patrocinios: solo pagas cada entrega cuando la apruebas.")), React.createElement(GrowthCards, null), REAL && AUTH && AUTH.currentUser && !AUTH.currentUser.emailVerified && React.createElement(VerifyBanner, null), React.createElement(BudgetAskCard, null), done < steps.length && React.createElement("div", {
     className: "card fu1 mt16",
     style: {
       borderColor: "var(--border)"
@@ -11448,7 +11502,11 @@ function EventSheet({
     const pk = f.packages.map(p => ({
       name: (p.name || "").trim(),
       price: Number(p.price) || 0,
-      items: (p.items || []).map(x => x.trim()).filter(Boolean)
+      items: (p.items || []).map(x => x.trim()).filter(Boolean),
+      ...(slotsOf(p) > 1 ? {
+        slots: slotsOf(p),
+        excl: !!p.excl
+      } : {})
     })).filter(p => p.name || p.items.length);
     if (pk.some(p => !p.name || !p.price || !p.items.length)) return bad("Cada paquete necesita nombre, precio y al menos una cosa incluida.");
     f.packages = pk;
@@ -11692,7 +11750,10 @@ function EventSheet({
     }
   }, "Las marcas eligen un paquete con un toque y el acuerdo se arma solo. Puedes usar los sugeridos y editarlos."), React.createElement("div", {
     className: "hint mb12"
-  }, "\uD83D\uDCA1 ", React.createElement("div", null, React.createElement("b", null, "Precio sugerido."), " ", priceHint(f, ev && ev.id).txt)), f.packages.map((p, i) => React.createElement("div", {
+  }, "\uD83D\uDCA1 ", React.createElement("div", null, React.createElement("b", null, "Precio sugerido."), " ", priceHint(f, ev && ev.id).txt)), React.createElement(CoSponsorBtn, {
+    f: f,
+    set: set
+  }), f.packages.map((p, i) => React.createElement("div", {
     key: i,
     className: "mcard"
   }, React.createElement("div", {
@@ -11728,6 +11789,9 @@ function EventSheet({
     value: p.items.join("\n"),
     onChange: e => setP(i, "items", e.target.value.split("\n")),
     placeholder: "Qu\xE9 incluye (una cosa por l\xEDnea)"
+  }), React.createElement(SlotEditor, {
+    p: p,
+    set: (k, v) => setP(i, k, v)
   }))), React.createElement("div", {
     style: {
       display: "flex",
@@ -11891,6 +11955,8 @@ function EventCard({
     u: ow
   }), React.createElement(SupReadyPill, {
     u: ow
+  }), React.createElement(TrustPills, {
+    u: ow
   }), ow && isProUser(ow) && React.createElement("span", {
     className: "pill",
     style: {
@@ -11903,7 +11969,13 @@ function EventCard({
       background: "rgba(255,255,255,.06)",
       color: "var(--muted)"
     }
-  }, "\uD83D\uDCE6 ", e.packages.length, " paquete", e.packages.length > 1 ? "s" : "")), React.createElement("div", {
+  }, "\uD83D\uDCE6 ", e.packages.length, " paquete", e.packages.length > 1 ? "s" : ""), isCo(e) && React.createElement("span", {
+    className: "pill",
+    style: {
+      background: "rgba(23,212,160,.12)",
+      color: "var(--teal)"
+    }
+  }, "\uD83E\uDD1D Cupos desde ", money(coFrom(e), curOf(e)))), React.createElement("div", {
     className: "tsm"
   }, React.createElement("span", {
     className: "cmu"
@@ -12040,6 +12112,7 @@ function ExploreView() {
   const pro = isProUser(user),
     nAdv = advCount(adv);
   const [kd, setKd] = useState("todos");
+  const [onlyFact, setOnlyFact] = useState(false);
   const [q, setQ] = useState(""),
     [cat, setCat] = useState("Todos"),
     [sel, setSel] = useState(() => route && route.open ? DB.events().find(e => e.id === route.open) || null : null),
@@ -12050,7 +12123,7 @@ function ExploreView() {
   useEffect(() => {
     if (sel && sel.ownerId !== user.id) logEventView(sel.id, "app");
   }, [sel && sel.id]);
-  const evs = DB.events().filter(e => e.ownerId !== user.id && !(userById(e.ownerId) || {}).suspended).filter(e => kd === "todos" || kindOf(e) === kd).filter(e => cat === "Todos" || e.cat === cat).filter(e => !q || (e.name + " " + e.loc + " " + e.desc + " " + e.audience).toLowerCase().includes(q.toLowerCase())).filter(e => !pro || advPass(e, adv, user.cur || "CLP")).map(e => ({
+  const evs = DB.events().filter(e => e.ownerId !== user.id && !(userById(e.ownerId) || {}).suspended).filter(e => kd === "todos" || kindOf(e) === kd).filter(e => !onlyFact || ["factura", "exenta"].includes((userById(e.ownerId) || {}).fact)).filter(e => cat === "Todos" || e.cat === cat).filter(e => !q || (e.name + " " + e.loc + " " + e.desc + " " + e.audience).toLowerCase().includes(q.toLowerCase())).filter(e => !pro || advPass(e, adv, user.cur || "CLP")).map(e => ({
     e,
     s: matchScore(user, e),
     p: proStatus(userById(e.ownerId)).pro ? 1 : 0
@@ -12080,6 +12153,11 @@ function ExploreView() {
     className: "chip" + (cat === c ? " on" : ""),
     onClick: () => setCat(c)
   }, c === "Todos" ? "✨ Todos" : CATS.find(x => x.v === c).i + " " + c))), React.createElement("div", {
+    className: "chips mb8"
+  }, React.createElement("button", {
+    className: "chip" + (onlyFact ? " on" : ""),
+    onClick: () => setOnlyFact(v => !v)
+  }, "\uD83E\uDDFE Solo los que emiten factura")), React.createElement("div", {
     className: "seg"
   }, [["match", "⭐ Recomendados"], ["new", "🆕 Nuevos"], ["cheap", "💶 Menor presupuesto"]].map(([k, l]) => React.createElement("button", {
     key: k,
@@ -12148,7 +12226,15 @@ function ExploreView() {
     }
   }), React.createElement("div", {
     className: "tsm cmu mb12"
-  }, "\uD83D\uDCCD ", sel.loc, sel.date ? " · 📅 " + fdate(sel.date) : "", " \xB7 ", sel.cat), React.createElement("p", {
+  }, "\uD83D\uDCCD ", sel.loc, sel.date ? " · 📅 " + fdate(sel.date) : "", " \xB7 ", sel.cat), React.createElement("div", {
+    className: "row mb12",
+    style: {
+      gap: 6,
+      flexWrap: "wrap"
+    }
+  }, React.createElement(TrustPills, {
+    u: owner
+  })), React.createElement("p", {
     className: "tmd mb16",
     style: {
       lineHeight: 1.6
@@ -12227,11 +12313,15 @@ function ExploreView() {
   }, money(p.price, curOf(sel)))), p.items.map((it, j) => React.createElement("div", {
     key: j,
     className: "tsm cmu"
-  }, "\u2713 ", it)), React.createElement("button", {
+  }, "\u2713 ", it)), React.createElement(SlotInfo, {
+    ev: sel,
+    p: p
+  }), React.createElement("button", {
     className: "btn btn-p btn-sm mt12",
     style: {
       width: "100%"
     },
+    disabled: slotsOf(p) > 1 && !slotState(sel, p, user).ok,
     onClick: () => {
       setSel(null);
       go("nuevo", {
@@ -12239,7 +12329,7 @@ function ExploreView() {
         pkg: i
       });
     }
-  }, "Elegir ", p.name, " \u2192")))), owner && React.createElement("div", {
+  }, slotsOf(p) > 1 ? "Tomar un cupo " + p.name + " \u2192" : "Elegir " + p.name + " \u2192")))), owner && React.createElement("div", {
     className: "row mt12"
   }, React.createElement(Av, {
     u: owner,
@@ -12422,6 +12512,7 @@ const termsOf = c => JSON.stringify({
   amount: c.amount,
   fee: c.feePct || FEE,
   ai: !!c.aiClause,
+  co: c.pkg && c.slots > 1 ? [c.pkg, c.slots, !!c.excl] : undefined,
   ms: (c.milestones || []).map(m => {
     const b = [m.title, m.amount, m.due || ""];
     if (m.spec || m.proof || (m.refs || []).length) b.push({
@@ -12903,6 +12994,7 @@ ${cl("Objeto", `Por el presente instrumento, el Patrocinado se obliga a ejecutar
 <table><thead><tr><th>#</th><th>Entrega</th><th>Plazo</th><th>Monto</th></tr></thead><tbody>${rows}</tbody><tfoot><tr><td></td><td><b>Total</b></td><td></td><td style="text-align:right"><b>${$m(c.amount)}</b></td></tr></tfoot></table>
 ${c.milestones.some(m => m.spec || m.proof || (m.refs || []).length) ? `<p><b>Detalle de las Entregas.</b> Las partes precisan el contenido de las Entregas de la siguiente forma, que forma parte integrante de este contrato:</p><ol>${c.milestones.map((m, i) => `<li><b>${esc(m.title)}</b>: ${m.spec ? esc(m.spec) : "según su título y lo habitual en la industria"}.${m.proof ? ` Forma de acreditarla: ${esc(m.proof)}.` : ""} Materiales: ${m.prod === "evento" ? "de cargo del Patrocinado" : m.prod === "ambos" ? "de cargo de ambas partes según lo que coordinen por la Plataforma" : "los proporciona el Patrocinador"}.${(m.refs || []).length ? ` Archivos de referencia de lo esperado, que se entienden incorporados al contrato: ${m.refs.map(f => "“" + esc(f.name) + "” (id " + esc(f.id) + ")").join(", ")}.` : ""}</li>`).join("")}</ol>` : ""}
 <p>El Patrocinado acreditará el cumplimiento de cada Entrega subiendo a la Plataforma evidencia suficiente (fotografías, capturas de pantalla, enlaces, informes u otros medios idóneos). El Patrocinador deberá aprobar u objetar fundadamente cada Entrega dentro de siete (7) días corridos desde que la evidencia sea subida. Si no se pronuncia en ese plazo, el Patrocinado podrá iniciar el procedimiento de la cláusula décima.</p>
+${coClause(c)}
 ${cl("Precio", `El precio total del presente contrato es la suma de <b>${$m(c.amount)}</b> (${amountWords(c.amount, cur)}), que corresponde a la suma de los montos asignados a cada Entrega. Los montos indicados no incluyen el Impuesto al Valor Agregado (IVA). Si el Patrocinado es contribuyente de dicho impuesto, emitirá la factura correspondiente y el IVA será de cargo del Patrocinador, adicionalmente al precio. En caso contrario, emitirá el documento tributario que legalmente corresponda. Cada parte será exclusivamente responsable de sus propias obligaciones tributarias.${fx}`)}
 ${c.pay && c.pay.mode !== "protegido" ? cl("Forma de pago", payClause(c)) : cl("Pago protegido y mandato", PAYMENTS_LIVE ? `El Patrocinador depositará el precio total más la comisión de la cláusula sexta en la cuenta de pagos que la Plataforma mantenga con un proveedor de servicios de pago autorizado. Por este acto, ambas partes confieren a la Plataforma mandato para recibir dichos fondos, mantenerlos en custodia y pagar al Patrocinado el monto de cada Entrega una vez aprobada por el Patrocinador, o en la proporción que resulte del procedimiento de la cláusula décima, restituyendo al Patrocinador los montos que no correspondan ser pagados. La Plataforma no es parte del contrato de patrocinio ni garantiza su cumplimiento, sin perjuicio de las obligaciones propias de su mandato.` : `Mientras la Plataforma opere en <b>modo piloto</b>, sin procesamiento de pagos, el Patrocinador pagará directamente al Patrocinado el monto de cada Entrega, mediante transferencia electrónica a la cuenta bancaria que éste le informe por escrito a través de la Plataforma, dentro de los cinco (5) días hábiles siguientes a su aprobación o a la comunicación del resultado del procedimiento de la cláusula décima, en la proporción que éste determine. Las partes registrarán cada pago en la Plataforma. Cuando la Plataforma habilite el pago protegido con un proveedor de servicios de pago autorizado, las partes podrán adherir a dicha modalidad mediante aceptación electrónica.`)}
 ${cl("Comisión", c.feeAmt == null ? `La Plataforma cobra al Patrocinador una comisión de ${fee}% sobre el precio (${$m(feeAmt)}), más IVA si corresponde, adicional al precio. El Patrocinado recibe el cien por ciento (100%) del monto de cada Entrega aprobada.` : `${(() => {
@@ -13757,7 +13849,10 @@ function DealDetail({
     onClick: sendRev
   }, "Publicar rese\xF1a"), React.createElement("div", {
     className: "txs cmu mt8"
-  }, "Las rese\xF1as son p\xFAblicas y no se pueden borrar. Construyen la reputaci\xF3n de cada uno."))), next && React.createElement("div", {
+  }, "Las rese\xF1as son p\xFAblicas y no se pueden borrar. Construyen la reputaci\xF3n de cada uno."))), React.createElement(DealAfter, {
+    c: c,
+    isS: isS
+  }), next && React.createElement("div", {
     className: "hint mb12"
   }, "\uD83D\uDC49 ", React.createElement("div", null, React.createElement("b", null, "\xBFQu\xE9 sigue?"), " ", next.status === "pending" ? isS ? `${c.sponsoredName} debe cumplir “${next.title}” y subir la evidencia. Te avisaremos.` : `Cumple “${next.title}” y sube fotos o documentos con el botón “📤 Subir evidencia”.` : isS ? `Revisa la evidencia de “${next.title}”. Si está bien, apruébala.` : `La marca está revisando “${next.title}”. Cuando apruebe, ${P ? "sigue el pago según lo acordado" : "recibes el pago"}.`)), React.createElement(MetricsCard, {
     c: c,
@@ -14884,8 +14979,14 @@ function NewDeal() {
     [pay, setPay] = useState(() => {
       const b = isS ? user : userById(route.to);
       const r = b && b.reqs || [];
+      const e0_ = DB.events().find(e => e.id === route.ev),
+        so_ = isS ? e0_ && userById(e0_.ownerId) : user;
       return {
         ...DEF_PAY,
+        ...(so_ && so_.adv > 0 ? {
+          mode: "anticipo",
+          adv: so_.adv
+        } : {}),
         oc: r.includes("oc"),
         hes: r.includes("hes"),
         prov: r.includes("form") || r.includes("sii")
@@ -14969,6 +15070,15 @@ function NewDeal() {
       },
       eventId: ev.id,
       eventName: ev.name,
+      ...(() => {
+        const pk = ev.id === route.ev && route.pkg != null && ev.packages ? ev.packages[route.pkg] : null;
+        return pk ? {
+          pkg: pk.name,
+          slots: slotsOf(pk),
+          excl: !!pk.excl,
+          pkgSector: sponsor.sector || ""
+        } : {};
+      })(),
       sponsorId: sponsor.id,
       sponsorName: dispName(sponsor),
       sponsoredId: sponsored.id,
@@ -16151,14 +16261,18 @@ function AdminView() {
     }, "\uD83D\uDD04")
   }), React.createElement("div", {
     className: "seg"
-  }, [["metricas", "📊 Métricas"], ["espera", `📝 Espera (${W.length})`], ["revisar", `🛡️ Revisar (${Rp.length + pendingV.length + pendingA.length})`], ["mensajes", `✉️ Mensajes (${S.length + L.length + PL.length})`], ["disputas", `⚖️ Disputas (${(D.disputes || []).filter(d => d.status === "open" || d.status === "more").length})`], ["captacion", "🎯 Captación"], ["ajustes", "⚙️ Ajustes"]].map(([k, l]) => React.createElement("button", {
+  }, [["metricas", "📊 Métricas"], ["espera", `📝 Espera (${W.length})`], ["revisar", `🛡️ Revisar (${Rp.length + pendingV.length + pendingA.length})`], ["mensajes", `✉️ Mensajes (${S.length + L.length + PL.length})`], ["disputas", `⚖️ Disputas (${(D.disputes || []).filter(d => d.status === "open" || d.status === "more").length})`], ["captacion", "🎯 Captación"], ["casos", "🏆 Casos"], ["ajustes", "⚙️ Ajustes"]].map(([k, l]) => React.createElement("button", {
     key: k,
     className: tab === k ? "on" : "",
     onClick: () => setTab(k)
-  }, l))), tab === "captacion" && React.createElement(PipelineTab, null), tab === "disputas" && React.createElement(AdminDisputes, {
+  }, l))), tab === "captacion" && React.createElement(PipelineTab, null), tab === "casos" && React.createElement(AdminCases, {
+    D: D
+  }), tab === "disputas" && React.createElement(AdminDisputes, {
     D: D,
     reload: loadAll
-  }), tab === "metricas" && React.createElement("div", null, React.createElement("div", {
+  }), tab === "metricas" && React.createElement("div", null, React.createElement(MarketBalance, {
+    U: U
+  }), React.createElement("div", {
     className: "g4 mb12"
   }, kpi(U.length, "Usuarios"), kpi(byRole("patrocinado"), "Eventos/creadores"), kpi(byRole("patrocinador"), "Marcas"), kpi(W.length, "En lista de espera")), React.createElement("div", {
     className: "g4 mb12"
@@ -16897,7 +17011,7 @@ function ProfileExtras() {
     } else toast("No diste permiso", "⚠️", "Puedes activarlo en la configuración del navegador");
   };
   const ps = proStatus(user);
-  return React.createElement(React.Fragment, null, React.createElement(SupplierCard, null), React.createElement(BrandReqsCard, null), user.role !== "inversor" && React.createElement(React.Fragment, null, React.createElement("div", {
+  return React.createElement(React.Fragment, null, React.createElement(SupplierBasics, null), React.createElement(SupplierCard, null), React.createElement(BrandReqsCard, null), React.createElement(InviteCard, null), user.role !== "inversor" && React.createElement(React.Fragment, null, React.createElement("div", {
     className: "sec-t"
   }, "\uD83D\uDC8E Mi plan"), React.createElement("div", {
     className: "card mb12",
@@ -18176,6 +18290,799 @@ function PlansTab() {
     onBack: () => go("perfil", {})
   });
 }
+// ===== v13.5 · Arreglos desde la simulación del mercado =====
+try {
+  const r0 = new URLSearchParams(location.search).get("ref");
+  if (r0 && /^[A-Za-z0-9_-]{2,60}$/.test(r0)) localStorage.setItem("gs_ref", r0);
+} catch (e) {}
+const refField = () => {
+  try {
+    const r = localStorage.getItem("gs_ref");
+    return r ? {
+      refBy: r
+    } : {};
+  } catch (e) {
+    return {};
+  }
+};
+const refLink = u => "https://getsponzo.com/?ref=" + encodeURIComponent(u.id);
+const REF_DAYS = 30,
+  REF_MAX = 6;
+const myRefs = u => DB.users().filter(x => u && x.refBy === u.id && x.id !== u.id && !x.suspended);
+function refPro(u) {
+  if (!u) return null;
+  const rs = myRefs(u).filter(x => x.role === "patrocinador" && rutValidated(x)).sort((a, b) => (a.created || "").localeCompare(b.created || "")).slice(0, REF_MAX);
+  if (!rs.length) return null;
+  let until = 0;
+  for (const r of rs) {
+    const st = Math.max(new Date(r.created || Date.now()).getTime(), until);
+    until = st + REF_DAYS * 864e5;
+  }
+  return until > Date.now() ? {
+    until: new Date(until).toISOString(),
+    n: rs.length
+  } : null;
+}
+function respHoursOf(uid) {
+  const hs = [];
+  for (const ch of DB.chats()) {
+    if (!ch.participants || !ch.participants.includes(uid)) continue;
+    const ms = ch.messages || [];
+    for (let i = 1; i < ms.length; i++) {
+      const a = ms[i - 1],
+        b = ms[i];
+      if (b.from === uid && a.from !== uid && a.from !== "sys" && a.ts && b.ts) {
+        const d = (new Date(b.ts) - new Date(a.ts)) / 36e5;
+        if (d >= 0 && d < 720) hs.push(d);
+      }
+    }
+  }
+  if (hs.length < 2) return null;
+  hs.sort((x, y) => x - y);
+  return Math.round(hs[Math.floor(hs.length / 2)] * 10) / 10;
+}
+const fmtResp = h => h < 1 ? "menos de 1 h" : "~" + (h < 24 ? Math.round(h) + " h" : Math.round(h / 24) + (Math.round(h / 24) === 1 ? " día" : " días"));
+function pendingReplies(uid) {
+  return DB.chats().filter(ch => ch.participants && ch.participants.includes(uid)).map(ch => {
+    const ms = ch.messages || [];
+    const l = ms[ms.length - 1];
+    return l && l.from !== uid && l.from !== "sys" && l.ts ? {
+      ch,
+      l,
+      h: (Date.now() - new Date(l.ts)) / 36e5
+    } : null;
+  }).filter(Boolean);
+}
+const FACT_OPTS = [["factura", "🧾 Factura"], ["exenta", "🧾 Factura exenta"], ["boleta", "📄 Boleta de honorarios"], ["no", "Todavía ninguno"]];
+const ADV_OPTS = [0, 20, 30, 50];
+function TrustPills({
+  u
+}) {
+  if (!u || u.role !== "patrocinado") return null;
+  const P = (t, k) => /*#__PURE__*/React.createElement("span", {
+    key: k,
+    className: "pill",
+    style: {
+      background: "rgba(23,212,160,.1)",
+      color: "var(--teal)"
+    }
+  }, t);
+  const out = [];
+  if (u.fact === "factura" || u.fact === "exenta") out.push(P("🧾 Emite factura", "f"));else if (u.fact === "boleta") out.push(P("📄 Boleta de honorarios", "b"));
+  if (u.adv > 0) out.push(/*#__PURE__*/React.createElement("span", {
+    key: "a",
+    className: "pill",
+    style: {
+      background: "rgba(245,200,66,.12)",
+      color: "var(--warn)"
+    }
+  }, "💵 Pide anticipo " + u.adv + "%"));
+  if (u.respH != null) out.push(P("⚡ Responde en " + fmtResp(u.respH), "r"));
+  return out.length ? /*#__PURE__*/React.createElement(React.Fragment, null, out) : null;
+}
+function FactGuide({
+  onClose
+}) {
+  const {
+    user,
+    toast
+  } = useApp();
+  const [sent, setSent] = useState(false);
+  const want = async () => {
+    try {
+      await addPublic("support", {
+        type: "factura_mandato",
+        msg: "Quiero que GetSponzo facture por mí",
+        name: user ? dispName(user) : "",
+        uid: user ? user.id : ""
+      });
+    } catch (e) {}
+    if (REAL) mailNotify(MAIL_CONTACTO, "🧾 Interés: GetSponzo facture por mí", {
+      "Quién": user ? dispName(user) : "",
+      "Rol": user ? user.role : ""
+    });
+    setSent(true);
+    toast("Anotamos tu interés", "🧾", "Te avisamos cuando esté disponible");
+  };
+  const S = (n, t, d) => /*#__PURE__*/React.createElement("div", {
+    className: "row mb12",
+    style: {
+      gap: 10,
+      alignItems: "flex-start"
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "fw7 cte",
+    style: {
+      minWidth: 22
+    }
+  }, n), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("div", {
+    className: "fw7 tsm"
+  }, t), /*#__PURE__*/React.createElement("div", {
+    className: "txs cmu",
+    style: {
+      lineHeight: 1.5
+    }
+  }, d)));
+  return /*#__PURE__*/React.createElement(Sheet, {
+    title: "C\xF3mo entregar factura o boleta",
+    icon: "\uD83E\uDDFE",
+    onClose: onClose
+  }, /*#__PURE__*/React.createElement("p", {
+    className: "tsm cmu mb12",
+    style: {
+      lineHeight: 1.55
+    }
+  }, "Las empresas medianas y grandes casi siempre piden factura. Sin ella, muchos acuerdos se caen en compras. Estos tr\xE1mites son gratis."), /*#__PURE__*/React.createElement("div", {
+    className: "fw7 mb8"
+  }, "Si eres un club u organizaci\xF3n"), S("1", "Personalidad jurídica", "En tu municipalidad o en el registro de organizaciones deportivas del IND."), S("2", "RUT de la organización", "Se obtiene en el SII con la escritura o el certificado de la personalidad jurídica."), S("3", "Inicio de actividades", "En sii.cl, en línea y sin costo."), S("4", "Emitir la factura", "Con el sistema de facturación gratuito del SII. Pregunta a un contador si tu patrocinio va con IVA o exento."), /*#__PURE__*/React.createElement("div", {
+    className: "fw7 mb8 mt8"
+  }, "Si eres deportista o creador"), S("•", "Boleta de honorarios electrónica", "Se emite gratis en sii.cl. La empresa retiene el impuesto. Algunas grandes empresas solo aceptan factura: en ese caso puedes iniciar actividades como persona."), /*#__PURE__*/React.createElement("div", {
+    className: "hint mt12"
+  }, "\uD83D\uDCA1 ", /*#__PURE__*/React.createElement("div", null, "\xBFPrefieres no hacer tr\xE1mites? Estamos evaluando que GetSponzo facture por cuenta tuya.", sent ? /*#__PURE__*/React.createElement("b", null, " \u2705 Te anotamos.") : /*#__PURE__*/React.createElement("button", {
+    className: "txs cte fw7",
+    style: {
+      textDecoration: "underline",
+      marginLeft: 6
+    },
+    onClick: want
+  }, "Me interesa"))), /*#__PURE__*/React.createElement("div", {
+    className: "txs cmu mt12"
+  }, "Informaci\xF3n general, no es asesor\xEDa tributaria."));
+}
+function SupplierBasics({
+  compact
+}) {
+  const {
+    user,
+    setUser,
+    toast
+  } = useApp();
+  const [guide, setGuide] = useState(false);
+  if (!user || user.role !== "patrocinado") return null;
+  const set = patch => {
+    setUser({
+      ...user,
+      ...patch
+    });
+    toast("Guardado", "✅", "Las marcas lo ven en tu ficha");
+  };
+  if (compact && user.fact && user.adv != null) return null;
+  return /*#__PURE__*/React.createElement("div", {
+    className: "card mt16",
+    style: {
+      borderColor: "rgba(23,212,160,.35)"
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "fw7 mb8"
+  }, "\uD83C\uDFF7\uFE0F Lo primero que preguntan las marcas"), /*#__PURE__*/React.createElement("div", {
+    className: "tsm cmu mb8"
+  }, "\xBFQu\xE9 documento puedes entregar?"), /*#__PURE__*/React.createElement("div", {
+    className: "chips mb8"
+  }, FACT_OPTS.map(([k, l]) => /*#__PURE__*/React.createElement("button", {
+    key: k,
+    className: "chip" + (user.fact === k ? " on" : ""),
+    onClick: () => set({
+      fact: k
+    })
+  }, l))), (user.fact === "no" || user.fact === "boleta") && /*#__PURE__*/React.createElement("div", {
+    className: "hint mb8"
+  }, "\u26A0\uFE0F ", /*#__PURE__*/React.createElement("div", null, "Las empresas medianas y grandes suelen exigir factura. ", /*#__PURE__*/React.createElement("button", {
+    className: "txs cte fw7",
+    style: {
+      textDecoration: "underline"
+    },
+    onClick: () => setGuide(true)
+  }, "C\xF3mo sacarla gratis \u2192"))), /*#__PURE__*/React.createElement("div", {
+    className: "tsm cmu mb8 mt8"
+  }, "\xBFNecesitas anticipo para producir?"), /*#__PURE__*/React.createElement("div", {
+    className: "chips"
+  }, ADV_OPTS.map(p => /*#__PURE__*/React.createElement("button", {
+    key: p,
+    className: "chip" + ((user.adv || 0) === p && user.adv != null ? " on" : ""),
+    onClick: () => set({
+      adv: p
+    })
+  }, p ? p + "%" : "No"))), /*#__PURE__*/React.createElement("div", {
+    className: "txs cmu mt8"
+  }, "Si pides anticipo, la propuesta de la marca parte con ese porcentaje."), guide && /*#__PURE__*/React.createElement(FactGuide, {
+    onClose: () => setGuide(false)
+  }));
+}
+function InviteCard() {
+  const {
+    user,
+    toast
+  } = useApp();
+  if (!user || user.role !== "patrocinado" && user.role !== "patrocinador") return null;
+  const link = refLink(user),
+    refs = myRefs(user).filter(x => x.role === "patrocinador"),
+    rp = refPro(user);
+  const isP = user.role === "patrocinado";
+  const msg = isP ? "Hola, estoy en GetSponzo, una plataforma para cerrar patrocinios con contrato y pago por entregas. Si quieres patrocinarnos, regístrate aquí: " : "Hola, estoy usando GetSponzo para encontrar eventos y creadores para patrocinar, con contrato y pago por entregas. Te lo recomiendo: ";
+  const copy = async () => {
+    try {
+      await navigator.clipboard.writeText(link);
+      toast("Link copiado", "🔗", "Pégalo en WhatsApp o por correo");
+    } catch (e) {
+      toast("Copia este link", "🔗", link);
+    }
+  };
+  return /*#__PURE__*/React.createElement("div", {
+    className: "card mt16"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "fw7 mb8"
+  }, isP ? "🤝 Trae a una marca y gana 1 mes de Pro" : "🤝 Invita a otra marca y gana 1 mes de Pro Marca"), /*#__PURE__*/React.createElement("div", {
+    className: "tsm cmu mb12",
+    style: {
+      lineHeight: 1.5
+    }
+  }, EN() ? (isP ? "Know a brand that sponsors you or could? Send them your link. " : "With your link another brand joins and you get Brand Pro (lower fee). ") + "For each brand that signs up and verifies its tax ID, you add 30 days of Pro (up to 6 months)." : (isP ? "¿Conoces una marca que ya te auspicia o que podría hacerlo? Mándale tu link. " : "Con tu link, otra marca entra y tú ganas Pro Marca (comisión rebajada). ") + "Por cada marca que se registre y verifique su RUT, sumas 30 días de Pro (hasta 6 meses)."), /*#__PURE__*/React.createElement("div", {
+    className: "row",
+    style: {
+      gap: 8,
+      flexWrap: "wrap"
+    }
+  }, /*#__PURE__*/React.createElement("button", {
+    className: "btn btn-g btn-sm",
+    onClick: copy
+  }, "\uD83D\uDD17 Copiar mi link"), /*#__PURE__*/React.createElement("a", {
+    className: "btn btn-p btn-sm",
+    href: "https://wa.me/?text=" + encodeURIComponent(msg + link),
+    target: "_blank",
+    rel: "noopener"
+  }, "\uD83D\uDCAC Enviar por WhatsApp")), /*#__PURE__*/React.createElement("div", {
+    className: "txs cmu mt12"
+  }, refs.length ? (EN() ? "Brands that joined with your link: " : "Marcas que entraron con tu link: ") + refs.length + (rp ? " · Pro hasta " + fdate(rp.until) : " · se activa cuando verifiquen su RUT") : "Todavía ninguna marca entró con tu link."));
+}
+function ReplyNudge() {
+  const {
+    user,
+    setUser,
+    go
+  } = useApp();
+  const pend = pendingReplies(user.id).filter(x => x.h >= 6);
+  const h = respHoursOf(user.id);
+  useEffect(() => {
+    if (h != null && h !== user.respH) setUser({
+      ...user,
+      respH: h
+    });
+  }, [h]);
+  if (!pend.length) return null;
+  return /*#__PURE__*/React.createElement("div", {
+    className: "card mt16",
+    style: {
+      borderColor: "rgba(245,200,66,.45)"
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "fw7 mb8"
+  }, "\uD83D\uDCAC ", EN() ? pend.length === 1 ? "1 message is waiting for your reply" : pend.length + " messages are waiting for your reply" : pend.length === 1 ? "Tienes 1 mensaje esperando respuesta" : "Tienes " + pend.length + " mensajes esperando respuesta"), /*#__PURE__*/React.createElement("div", {
+    className: "tsm cmu mb12",
+    style: {
+      lineHeight: 1.5
+    }
+  }, EN() ? (user.role === "patrocinado" ? "Brands choose those who reply fast." : "Sponsees also choose who to work with.") + " Turn on notifications in Profile so you never miss one." : (user.role === "patrocinado" ? "Las marcas eligen a quien responde rápido." : "Los patrocinados también eligen con quién trabajar.") + (h != null ? " Hoy respondes en " + fmtResp(h) + "." : "") + " Activa los avisos en Perfil para no perderte ninguno."), /*#__PURE__*/React.createElement("button", {
+    className: "btn btn-p btn-sm",
+    onClick: () => go("mensajes", {})
+  }, "Responder ahora"));
+}
+function RenewCard() {
+  const {
+    user,
+    go
+  } = useApp();
+  if (!user || user.role !== "patrocinador") return null;
+  const done = myContracts(user.id).filter(c => c.sponsorId === user.id && cStatus(c) === "done");
+  const seen = {},
+    L = [];
+  for (const c of done) if (!seen[c.sponsoredId]) {
+    seen[c.sponsoredId] = 1;
+    L.push(c);
+  }
+  if (!L.length) return null;
+  return /*#__PURE__*/React.createElement("div", {
+    className: "card mt16"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "fw7 mb8"
+  }, "\uD83D\uDD01 Vuelve a patrocinar a quien ya cumpli\xF3"), /*#__PURE__*/React.createElement("div", {
+    className: "tsm cmu mb12",
+    style: {
+      lineHeight: 1.5
+    }
+  }, EN() ? (renewOn() ? "Repeating with the same sponsee lowers the fee to 7% on the 2nd deal and 5% from the 3rd." : "From January 2027, repeating with the same sponsee lowers the fee to 7% and then 5%.") + " You keep the contract, deliverables and reputation." : (renewOn() ? "Al repetir con el mismo patrocinado, la comisión baja a 7% en el 2º acuerdo y a 5% desde el 3º." : "Desde enero 2027, al repetir con el mismo patrocinado la comisión baja a 7% y luego a 5%.") + " Y mantienes contrato, entregas y reputación."), L.slice(0, 4).map(c => /*#__PURE__*/React.createElement("div", {
+    key: c.id,
+    className: "lrow"
+  }, /*#__PURE__*/React.createElement("div", {
+    style: {
+      flex: 1,
+      minWidth: 0
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "tsm fw6 ellip"
+  }, c.sponsoredName), /*#__PURE__*/React.createElement("div", {
+    className: "txs cmu ellip"
+  }, c.eventName || "")), /*#__PURE__*/React.createElement("button", {
+    className: "btn btn-g btn-sm",
+    onClick: () => go("nuevo", c.eventId ? {
+      ev: c.eventId
+    } : {})
+  }, "Renovar"))));
+}
+function GrowthCards() {
+  const {
+    user
+  } = useApp();
+  if (!user || user.role !== "patrocinado" && user.role !== "patrocinador") return null;
+  return /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement(ReplyNudge, null), user.role === "patrocinado" && /*#__PURE__*/React.createElement(SupplierBasics, {
+    compact: true
+  }), user.role === "patrocinado" && /*#__PURE__*/React.createElement(CoNudge, null), /*#__PURE__*/React.createElement(RenewCard, null), /*#__PURE__*/React.createElement(InviteCard, null));
+}
+function DealAfter({
+  c,
+  isS
+}) {
+  const {
+    user,
+    go,
+    toast,
+    bump
+  } = useApp();
+  const [q, setQ] = useState((c && c.showQuote || {})[user.id] || "");
+  if (!c || cStatus(c) !== "done") return null;
+  const mine = !!(c.showOk || {})[user.id],
+    other = !!(c.showOk || {})[isS ? c.sponsoredId : c.sponsorId];
+  const save = patch => {
+    DB.setContracts(DB.contracts().map(x => x.id !== c.id ? x : {
+      ...x,
+      ...patch
+    }));
+    bump && bump();
+  };
+  return /*#__PURE__*/React.createElement("div", {
+    className: "card mb12"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "fw7 mb8"
+  }, "\uD83D\uDD01 \xBFRepetimos?"), /*#__PURE__*/React.createElement("div", {
+    className: "tsm cmu mb12",
+    style: {
+      lineHeight: 1.5
+    }
+  }, isS ? renewOn() ? "Si vuelves a patrocinar a " + c.sponsoredName + ", tu comisión baja a 7% (y a 5% desde el 3º acuerdo)." : "Desde enero 2027, si vuelves a patrocinar a " + c.sponsoredName + ", tu comisión baja a 7% y luego a 5%." : "Propón el próximo acuerdo a " + c.sponsorName + " desde aquí: mantienes contrato, pagos por entrega y tu reputación."), /*#__PURE__*/React.createElement("button", {
+    className: "btn btn-p btn-sm mb12",
+    style: {
+      width: "100%"
+    },
+    onClick: () => go("nuevo", isS ? c.eventId ? {
+      ev: c.eventId
+    } : {} : {
+      to: c.sponsorId,
+      ev: c.eventId
+    })
+  }, isS ? "Renovar con " + c.sponsoredName : "Proponer otro acuerdo"), /*#__PURE__*/React.createElement("label", {
+    className: "row",
+    style: {
+      gap: 8,
+      alignItems: "flex-start",
+      cursor: "pointer"
+    }
+  }, /*#__PURE__*/React.createElement("input", {
+    type: "checkbox",
+    checked: mine,
+    onChange: e => {
+      save({
+        showOk: {
+          ...(c.showOk || {}),
+          [user.id]: e.target.checked
+        }
+      });
+      toast(e.target.checked ? "Gracias por autorizar" : "Autorización retirada", "🏆");
+    },
+    style: {
+      width: 18,
+      height: 18,
+      marginTop: 2,
+      accentColor: "#17d4a0",
+      appearance: "auto",
+      flexShrink: 0
+    }
+  }), /*#__PURE__*/React.createElement("span", {
+    className: "txs cmu",
+    style: {
+      lineHeight: 1.5
+    }
+  }, "Acepto que GetSponzo muestre este acuerdo como caso en su portada: nombres, tipo de patrocinio y un rango de monto, nunca la cifra exacta. ", other ? "La otra parte ya aceptó." : "Se publica solo si ambos aceptan.")), mine && /*#__PURE__*/React.createElement("div", {
+    className: "mt8"
+  }, /*#__PURE__*/React.createElement("input", {
+    className: "inp",
+    value: q,
+    maxLength: 160,
+    onChange: e => setQ(e.target.value),
+    onBlur: () => save({
+      showQuote: {
+        ...(c.showQuote || {}),
+        [user.id]: q.trim()
+      }
+    }),
+    placeholder: "Tu frase para la portada (opcional)"
+  })));
+}
+const amtRange = (v, cur) => {
+  const u = conv(v, cur || "CLP", "USD");
+  return u < 1000 ? "Menos de US$1.000" : u < 5000 ? "US$1.000 a 5.000" : u < 20000 ? "US$5.000 a 20.000" : "Más de US$20.000";
+};
+function CasesStrip() {
+  const L = (CFG.cases || []).filter(x => x && x.a && x.b);
+  if (!L.length) return null;
+  return /*#__PURE__*/React.createElement("section", {
+    style: {
+      padding: "26px 0 6px"
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "container"
+  }, /*#__PURE__*/React.createElement("h2", {
+    className: "fw7",
+    style: {
+      fontSize: 22,
+      marginBottom: 14
+    }
+  }, "Ya conf\xEDan en GetSponzo"), /*#__PURE__*/React.createElement("div", {
+    className: "g4",
+    style: {
+      gridTemplateColumns: "repeat(auto-fit,minmax(240px,1fr))",
+      gap: 12
+    }
+  }, L.slice(0, 6).map((x, i) => /*#__PURE__*/React.createElement("div", {
+    key: i,
+    className: "card",
+    style: {
+      borderColor: "rgba(255,255,255,.08)"
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "fw7",
+    style: {
+      fontSize: 15
+    }
+  }, x.b, " ", /*#__PURE__*/React.createElement("span", {
+    className: "cmu"
+  }, "patrocin\xF3 a"), " ", x.a), /*#__PURE__*/React.createElement("div", {
+    className: "txs cmu mt8"
+  }, x.kind || "Patrocinio", " \xB7 ", x.range), x.quote ? /*#__PURE__*/React.createElement("div", {
+    className: "tsm mt12",
+    style: {
+      lineHeight: 1.5
+    }
+  }, "\u201C", x.quote, "\u201D", /*#__PURE__*/React.createElement("div", {
+    className: "txs cmu mt8"
+  }, "\u2014 ", x.qBy)) : null)))));
+}
+const VS_ROWS = [["Contrato con cada entrega detallada", "No", "Sí, firmado en línea"], ["Pago", "Cuando se acuerde (o no)", "Por entrega, con anticipo o factura a 30 días"], ["Si algo sale mal", "Discutir por chat", "Resolución neutral en 7 días"], ["Ficha de proveedor y documentos", "Mandar papeles a mano", "Lista y compartida al firmar"], ["Reputación", "Se pierde en el chat", "Reseñas y pagos a tiempo que cuentan"], ["Métricas para la marca", "Capturas sueltas", "Reporte de retorno"], ["Renovar el año siguiente", "Empezar de cero", "Un clic y comisión más baja"]];
+function WhatsAppVs() {
+  return /*#__PURE__*/React.createElement("section", {
+    style: {
+      padding: "26px 0 6px"
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "container"
+  }, /*#__PURE__*/React.createElement("h2", {
+    className: "fw7",
+    style: {
+      fontSize: 22,
+      marginBottom: 6
+    }
+  }, "\xBFPor qu\xE9 no hacerlo por WhatsApp?"), /*#__PURE__*/React.createElement("p", {
+    className: "tsm cmu mb12"
+  }, "Puedes, pero esto es lo que pierdes."), /*#__PURE__*/React.createElement("div", {
+    className: "card",
+    style: {
+      padding: "4px 14px",
+      overflowX: "auto"
+    }
+  }, /*#__PURE__*/React.createElement("table", {
+    style: {
+      width: "100%",
+      borderCollapse: "collapse",
+      fontSize: 13.5
+    }
+  }, /*#__PURE__*/React.createElement("thead", null, /*#__PURE__*/React.createElement("tr", null, /*#__PURE__*/React.createElement("th", {
+    style: {
+      textAlign: "left",
+      padding: "10px 6px",
+      color: "var(--muted)",
+      fontWeight: 600
+    }
+  }), /*#__PURE__*/React.createElement("th", {
+    style: {
+      textAlign: "left",
+      padding: "10px 6px",
+      color: "var(--muted)",
+      fontWeight: 600
+    }
+  }, "WhatsApp"), /*#__PURE__*/React.createElement("th", {
+    style: {
+      textAlign: "left",
+      padding: "10px 6px",
+      color: "var(--teal)",
+      fontWeight: 700
+    }
+  }, "GetSponzo"))), /*#__PURE__*/React.createElement("tbody", null, VS_ROWS.map(([a, b, c]) => /*#__PURE__*/React.createElement("tr", {
+    key: a,
+    style: {
+      borderTop: "1px solid rgba(255,255,255,.07)"
+    }
+  }, /*#__PURE__*/React.createElement("td", {
+    style: {
+      padding: "9px 6px",
+      fontWeight: 600
+    }
+  }, a), /*#__PURE__*/React.createElement("td", {
+    style: {
+      padding: "9px 6px",
+      color: "var(--muted)"
+    }
+  }, b), /*#__PURE__*/React.createElement("td", {
+    style: {
+      padding: "9px 6px"
+    }
+  }, c))))))));
+}
+function AdminCases({
+  D
+}) {
+  const {
+    toast
+  } = useApp();
+  const [, setN] = useState(0);
+  const C = (D && D.contracts || []).filter(c => c.milestones && cStatus(c) === "done" && c.showOk && c.showOk[c.sponsorId] && c.showOk[c.sponsoredId]);
+  const pub = CFG.cases || [];
+  const isPub = c => pub.some(x => x.cid === (c._id || c.id));
+  const toggle = async c => {
+    const id = c._id || c.id;
+    const ev = DB.events().find(e => e.id === c.eventId);
+    const q = (c.showQuote || {})[c.sponsoredId] || (c.showQuote || {})[c.sponsorId] || "";
+    const qBy = (c.showQuote || {})[c.sponsoredId] ? c.sponsoredName : c.sponsorName;
+    const next = isPub(c) ? pub.filter(x => x.cid !== id) : [...pub, {
+      cid: id,
+      a: c.sponsoredName,
+      b: c.sponsorName,
+      kind: ev ? ev.cat || "" : "",
+      range: amtRange(c.amount, c.cur),
+      quote: q,
+      qBy
+    }];
+    try {
+      if (REAL) await saveConfig({
+        cases: next
+      });else CFG = {
+        ...CFG,
+        cases: next
+      };
+      toast(isPub(c) ? "Caso publicado" : "Caso quitado", "🏆");
+    } catch (e) {
+      toast("No se pudo guardar", "⚠️");
+    }
+    setN(n => n + 1);
+  };
+  return /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("div", {
+    className: "hint mb12"
+  }, "\uD83C\uDFC6 ", /*#__PURE__*/React.createElement("div", null, "Acuerdos terminados en que ", /*#__PURE__*/React.createElement("b", null, "ambas partes"), " aceptaron aparecer en la portada. Al publicar se muestran nombres, tipo y rango de monto.")), C.length === 0 ? /*#__PURE__*/React.createElement("div", {
+    className: "tsm cmu"
+  }, "Todav\xEDa no hay acuerdos con permiso de ambas partes.") : C.map(c => /*#__PURE__*/React.createElement("div", {
+    key: c._id || c.id,
+    className: "lrow"
+  }, /*#__PURE__*/React.createElement("div", {
+    style: {
+      flex: 1,
+      minWidth: 0
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "tsm fw6 ellip"
+  }, c.sponsorName, " \u2192 ", c.sponsoredName), /*#__PURE__*/React.createElement("div", {
+    className: "txs cmu ellip"
+  }, amtRange(c.amount, c.cur), (c.showQuote || {})[c.sponsoredId] || (c.showQuote || {})[c.sponsorId] ? " · con frase" : "")), /*#__PURE__*/React.createElement("button", {
+    className: "btn btn-sm " + (isPub(c) ? "btn-g" : "btn-p"),
+    onClick: () => toggle(c)
+  }, isPub(c) ? "Quitar" : "Publicar"))));
+}
+function MarketBalance({
+  U
+}) {
+  const p = U.filter(u => u.role === "patrocinado" && !u.suspended).length,
+    m = U.filter(u => u.role === "patrocinador" && !u.suspended).length;
+  const r = m ? p / m : p;
+  const bad = r > 3;
+  return /*#__PURE__*/React.createElement("div", {
+    className: "card mb12",
+    style: {
+      borderColor: bad ? "rgba(240,96,74,.5)" : "rgba(23,212,160,.35)"
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "fw7 mb8"
+  }, "\u2696\uFE0F Equilibrio del mercado"), /*#__PURE__*/React.createElement("div", {
+    className: "tsm"
+  }, /*#__PURE__*/React.createElement("b", {
+    style: {
+      fontSize: 22
+    }
+  }, m ? (Math.round(r * 10) / 10).toLocaleString("es-CL") : "—"), " patrocinados por cada marca (", p, " / ", m, ")"), /*#__PURE__*/React.createElement("div", {
+    className: "txs cmu mt8",
+    style: {
+      lineHeight: 1.5
+    }
+  }, bad ? "Hay demasiados patrocinados por marca: la mayoría no recibirá mensajes y se irá. Prioriza captar marcas (link de invitación, José, Captación) antes de sumar más eventos." : "Sano: hasta 3 patrocinados por marca, casi todos reciben propuestas."));
+}
+// ===== v13.6 · Co-patrocinio =====
+const LIVE_C = c => c.status !== "rejected" && c.status !== "cancelled" && c.status !== "expired";
+const slotsOf = p => Math.max(1, Number(p && p.slots) || 1);
+const pkgTaken = (ev, p) => DB.contracts().filter(c => c.eventId === ev.id && c.pkg === p.name && LIVE_C(c));
+const isCo = ev => (ev.packages || []).some(p => slotsOf(p) > 1);
+const coFrom = ev => Math.min(...(ev.packages || []).filter(p => slotsOf(p) > 1).map(p => Number(p.price) || 0));
+function slotState(ev, p, u) {
+  const t = pkgTaken(ev, p),
+    n = slotsOf(p),
+    left = Math.max(0, n - t.length);
+  const sectors = t.map(c => c.pkgSector || (userById(c.sponsorId) || {}).sector).filter(Boolean);
+  const mine = !!(u && t.some(c => c.sponsorId === u.id));
+  const clash = !!(p.excl && u && u.sector && sectors.includes(u.sector));
+  return {
+    n,
+    left,
+    sectors,
+    mine,
+    clash,
+    ok: left > 0 && !clash && !mine
+  };
+}
+function SlotInfo({
+  ev,
+  p
+}) {
+  const {
+    user
+  } = useApp();
+  if (slotsOf(p) <= 1) return null;
+  const s = slotState(ev, p, user);
+  return /*#__PURE__*/React.createElement("div", {
+    className: "txs mt8",
+    style: {
+      lineHeight: 1.5
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "fw7",
+    style: {
+      color: s.left > 0 ? "var(--teal)" : "var(--muted)"
+    }
+  }, "\uD83E\uDD1D Co-patrocinio \xB7 ", s.left > 0 ? s.left + " de " + s.n + " cupos disponibles" : "cupos agotados", p.excl ? " · un rubro por cupo" : ""), /*#__PURE__*/React.createElement("div", {
+    className: "cmu"
+  }, "Precio por marca. Compartes el evento con otras marcas."), s.sectors.length ? /*#__PURE__*/React.createElement("div", {
+    className: "cmu"
+  }, "Ya est\xE1n: ", s.sectors.join(", ")) : null, s.clash ? /*#__PURE__*/React.createElement("div", {
+    style: {
+      color: "var(--warn)"
+    }
+  }, "Ya hay una marca de tu rubro en este paquete.") : null, s.mine ? /*#__PURE__*/React.createElement("div", {
+    className: "cmu"
+  }, "Ya tomaste un cupo de este paquete.") : null);
+}
+function SlotEditor({
+  p,
+  set
+}) {
+  const n = slotsOf(p);
+  return /*#__PURE__*/React.createElement("div", {
+    className: "mt8"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "txs cmu mb8"
+  }, "\xBFCu\xE1ntas marcas pueden tomar este paquete?"), /*#__PURE__*/React.createElement("div", {
+    className: "chips",
+    style: {
+      flexWrap: "wrap"
+    }
+  }, [1, 2, 3, 4, 6, 10].map(k => /*#__PURE__*/React.createElement("button", {
+    key: k,
+    type: "button",
+    className: "chip" + (n === k ? " on" : ""),
+    onClick: () => set("slots", k)
+  }, k === 1 ? "1 (exclusivo)" : k + " marcas"))), n > 1 && /*#__PURE__*/React.createElement("label", {
+    className: "row txs mt8",
+    style: {
+      gap: 6,
+      cursor: "pointer"
+    }
+  }, /*#__PURE__*/React.createElement("input", {
+    type: "checkbox",
+    checked: !!p.excl,
+    onChange: e => set("excl", e.target.checked),
+    style: {
+      width: 16,
+      height: 16,
+      accentColor: "#17d4a0",
+      appearance: "auto"
+    }
+  }), "Un solo rubro por cupo (dos marcas de bebidas no comparten paquete)"));
+}
+function CoSponsorBtn({
+  f,
+  set
+}) {
+  const top = Number(f.budgetMax) || 0;
+  const has = (f.packages || []).some(p => slotsOf(p) > 1);
+  const r = n => Math.max(100, Math.round(n / 100) * 100);
+  const build = () => set("packages", [{
+    name: "Auspiciador principal",
+    price: r(top * .4),
+    slots: 1,
+    items: ["Marca principal del evento (nombre y logo destacado)", "Stand premium", "10 posts dedicados", "Informe de resultados"]
+  }, {
+    name: "Co-auspiciador",
+    price: r(top * .12),
+    slots: 3,
+    excl: true,
+    items: ["Logo en el material del evento", "Stand o espacio de marca", "4 posts dedicados"]
+  }, {
+    name: "Apoyo local",
+    price: r(top * .04),
+    slots: 6,
+    excl: false,
+    items: ["Logo en las redes del evento", "1 post dedicado", "Mención en el evento"]
+  }]);
+  return /*#__PURE__*/React.createElement("div", {
+    className: "hint mb12"
+  }, "\uD83E\uDD1D ", /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("b", null, "Co-patrocinio:"), " divide tu evento en cupos para varias marcas. Es m\xE1s f\xE1cil juntar varias marcas chicas que encontrar una que pague todo.", !has && top > 0 && /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    className: "txs cte fw7",
+    style: {
+      textDecoration: "underline",
+      marginLeft: 6
+    },
+    onClick: build
+  }, "Armar cupos sugeridos \u2192")));
+}
+const coClause = c => c.pkg && c.slots > 1 ? `<p><b>Co-patrocinio.</b> Las Entregas corresponden al paquete “${esc(c.pkg)}”, que el Patrocinado ofrece hasta a ${c.slots} patrocinadores para el mismo evento. El Patrocinador acepta compartir el evento con otros co-patrocinadores${c.excl ? ", y el Patrocinado se obliga a no aceptar dentro de este paquete a otro patrocinador del mismo rubro" + (c.pkgSector ? " (" + esc(c.pkgSector) + ")" : "") : ""}. La presencia de otros co-patrocinadores no da derecho a rebajar el precio.</p>` : "";
+function CoNudge() {
+  const {
+    user,
+    go
+  } = useApp();
+  if (!user || user.role !== "patrocinado") return null;
+  const big = DB.events().filter(e => e.ownerId === user.id && !isCo(e) && (Number(e.budgetMax) || 0) >= conv(3e6, "CLP", curOf(e)));
+  if (!big.length) return null;
+  return /*#__PURE__*/React.createElement("div", {
+    className: "card mt16",
+    style: {
+      borderColor: "rgba(23,212,160,.35)"
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "fw7 mb8"
+  }, "\uD83E\uDD1D Divide \u201C", big[0].name, "\u201D en cupos"), /*#__PURE__*/React.createElement("div", {
+    className: "tsm cmu mb12",
+    style: {
+      lineHeight: 1.5
+    }
+  }, "Pocas marcas pueden pagar un evento completo. Con co-patrocinio ofreces un cupo principal y varios cupos m\xE1s chicos, y entran m\xE1s marcas. Edita el evento y toca \u201CArmar cupos sugeridos\u201D."), /*#__PURE__*/React.createElement("button", {
+    className: "btn btn-p btn-sm",
+    onClick: () => go("eventos", {})
+  }, "Ir a mis eventos"));
+}
 const homeTab = u => u && u.role === "inversor" ? "resumen" : "inicio";
 function View() {
   const {
@@ -18499,6 +19406,7 @@ function App() {
           bio: "",
           loc: "",
           created: new Date().toISOString(),
+          ...refField(),
           ...(p.budgetBand != null ? {
             budgetBand: p.budgetBand,
             budgetAt: new Date().toISOString()
